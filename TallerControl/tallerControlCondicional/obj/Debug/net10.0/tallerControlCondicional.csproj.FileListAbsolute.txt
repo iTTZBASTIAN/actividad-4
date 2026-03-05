@@ -1,0 +1,4 @@
+C:\Users\navar\.templateengine\TallerControl\tallerControlCondicional\obj\Debug\net10.0\tallerControlCondicional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\navar\.templateengine\TallerControl\tallerControlCondicional\obj\Debug\net10.0\tallerControlCondicional.AssemblyInfoInputs.cache
+C:\Users\navar\.templateengine\TallerControl\tallerControlCondicional\obj\Debug\net10.0\tallerControlCondicional.AssemblyInfo.cs
+C:\Users\navar\.templateengine\TallerControl\tallerControlCondicional\obj\Debug\net10.0\tallerControlCondicional.csproj.CoreCompileInputs.cache
